@@ -16,7 +16,7 @@
 #include <proto/dos.h>
 
 #define GN_NAME    "GoodNews"
-#define GN_VERSION "0.4.0"
+#define GN_VERSION "1.3.5"
 #define GN_DATE    "22.12.2026"
 #define GN_BUILD_DAY 17887          /* days from 1.1.1978 to 22.12.2026 */
 #define GN_URL     "www.fixsomebits.net"

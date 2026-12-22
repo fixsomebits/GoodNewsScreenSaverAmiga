@@ -1,8 +1,7 @@
-GoodNews 0.4.0 - Bildschirmschoner mit positiven Nachrichten für den Amiga
+GoodNews 1.3.5 - Bildschirmschoner mit positiven Nachrichten für den Amiga
 ==========================================================================
 (c) 2026 Markus Debus          www.fixsomebits.net / info@fixsomebits.net
 https://github.com/fixsomebits/GoodNewsScreenSaverAmiga
-Testversion
 
 Zeigt nach einigen Minuten ohne Eingabe aktuelle positive Nachrichten aus
 RSS-Feeds: Überschrift, Kurztext und einen QR-Code zum Artikel. Das Programm
@@ -13,8 +12,9 @@ VORAUSSETZUNGEN
   - AGA, ECS oder Grafikkarte (Picasso96/CyberGraphX), z. B. PiStorm
   - TCP/IP-Stack (z. B. Roadshow) mit bsdsocket.library
   - AmiSSL 6 für https-Adressen (Aminet: util/libs/AmiSSL-v6-OS3.lha)
-  - richtig gestellte Uhr. Ohne sie funktioniert das Programm auch, aber das
-    Alter der Nachrichten und die Laufzeit der Zertifikate bleiben ungeprüft.
+  - Uhrzeit und Zeitzone richtig eingestellt (Prefs: Time und Locale).
+    Ist die Uhr nicht gestellt, läuft das Programm trotzdem; Alter der
+    Nachrichten und Laufzeit der Zertifikate bleiben dann ungeprüft.
 
 INSTALLATION
   Icon "Install" doppelklicken. Kopiert werden

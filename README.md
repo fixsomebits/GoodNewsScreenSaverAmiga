@@ -15,7 +15,8 @@ a QR code that leads to the full article. It is the little sister of the Windows
 | ![AGA, 640 x 256](docs/screenshots/aga_ocean.png) | |
 | *AGA chips, 640 x 256, 256 colours, theme "Ocean"* | |
 
-> **Status: test version 0.4.0.** Tested in an emulated Amiga 1200 with AmigaOS 3.2, not yet on real hardware.
+> Developed for an Amiga 1200 with PiStorm. Tested with AmigaOS 3.2 in an emulated Amiga 1200, with AGA and with a
+> graphics card. Reports from real hardware are welcome.
 
 ## Features
 
@@ -37,8 +38,8 @@ a QR code that leads to the full article. It is the little sister of the Windows
 - AmigaOS 3.2, 68020 or better, about 8 MB of fast RAM (Full HD: 20 MB)
 - A TCP/IP stack with `bsdsocket.library`, e.g. Roadshow
 - [AmiSSL 6](https://github.com/jens-maus/amissl/releases) for https addresses (Aminet: `util/libs/AmiSSL-v6-OS3.lha`)
-- The clock should be set. The program works without it, but then the age of the news and the validity period of the
-  certificates are not checked.
+- Clock and time zone set correctly (Prefs: *Time* and *Locale*). If the clock is not set, the program works
+  nevertheless, but the age of the news and the validity period of the certificates are not checked.
 
 ## Installation
 
@@ -114,7 +115,7 @@ The program is cross compiled, e.g. on Linux:
 1. Install [vbcc](http://www.compilers.de/vbcc.html) with the target `m68k-amigaos`, the NDK 3.2 (Aminet: `dev/misc/NDK3.2.lha`)
    and the AmiSSL 6 SDK (Aminet: `util/libs/AmiSSL-v6-SDK.lha`).
 2. `VBCC=/path/vbcc NDK=/path/ndk AMISSL_SDK=/path/AmiSSL/Developer ./build.sh` creates `bin/GoodNews`.
-3. `python3 package.py 0.4.0` creates the archive in `build/` (needs the Python package Pillow).
+3. `python3 package.py 1.3.5` creates the archive in `build/` (needs the Python package Pillow).
 
 ## License
 

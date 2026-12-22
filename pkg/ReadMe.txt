@@ -1,8 +1,7 @@
-GoodNews 0.4.0 - screen saver with positive news for the Amiga
+GoodNews 1.3.5 - screen saver with positive news for the Amiga
 ==============================================================
 (c) 2026 Markus Debus          www.fixsomebits.net / info@fixsomebits.net
 https://github.com/fixsomebits/GoodNewsScreenSaverAmiga
-Test version
 
 After some minutes without input it shows current positive news from RSS feeds:
 headline, teaser and a QR code that leads to the article. It is the little
@@ -13,7 +12,8 @@ REQUIREMENTS
   - AGA, ECS or a graphics card (Picasso96/CyberGraphX), e.g. PiStorm
   - TCP/IP stack (e.g. Roadshow) with bsdsocket.library
   - AmiSSL 6 for https addresses (Aminet: util/libs/AmiSSL-v6-OS3.lha)
-  - The clock should be set. The program works without it, but then the age of
+  - Clock and time zone set correctly (Prefs: Time and Locale).
+    If the clock is not set, the program works nevertheless, but the age of
     the news and the validity period of certificates are not checked.
 
 INSTALLATION

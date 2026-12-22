@@ -1,5 +1,5 @@
 # Changelog
 
-## 0.4.0 - 2026-12-22 (test version)
+## 1.3.5 - 2026-12-22
 
 First release.

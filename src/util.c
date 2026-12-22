@@ -166,6 +166,28 @@ static void fmt_date_hook(__reg("a0") struct Hook *h, __reg("a2") struct Locale 
     }
 }
 
+/* Copies a time format of Locale without the seconds: "%H:%M:%S" becomes "%H:%M". Germany and some other countries show
+ * seconds even in the short format, but our clock is only redrawn once per minute. The separator in front of the
+ * seconds is removed as well. %T is the abbreviation for %H:%M:%S. */
+static void without_seconds(char *out, LONG size, const char *format)
+{
+    LONG n = 0;
+    while (*format && n < size - 6) {
+        if (format[0] == '%' && format[1] == 'S') {
+            if (n && (out[n - 1] == ':' || out[n - 1] == '.' || out[n - 1] == ' ')) n--;
+            format += 2;
+        } else if (format[0] == '%' && format[1] == 'T') {
+            memcpy(out + n, "%H:%M", 5);
+            n += 5;
+            format += 2;
+        } else {
+            out[n++] = *format;
+            if (*format++ == '%' && *format) out[n++] = *format++; /* keep "%" and its letter together */
+        }
+    }
+    out[n] = 0;
+}
+
 /* current date or time in the format the user has chosen in the Locale preferences */
 void format_date(char *out, LONG size, BOOL time)
 {
@@ -175,12 +197,14 @@ void format_date(char *out, LONG size, BOOL time)
     if (loc) {
         struct Hook h;
         struct FmtOut o;
+        char shortTime[60];
+        without_seconds(shortTime, sizeof shortTime, loc->loc_ShortTimeFormat);
         memset(&h, 0, sizeof h);
         o.p = out;
         o.end = out + size - 1;
         h.h_Entry = (ULONG (*)())fmt_date_hook;
         h.h_Data = &o;
-        FormatDate(loc, time ? loc->loc_ShortTimeFormat : loc->loc_DateFormat, &ds, &h);
+        FormatDate(loc, time ? (STRPTR)shortTime : loc->loc_DateFormat, &ds, &h);
     } else if (time)
         fmt(out, "%02ld:%02ld", ds.ds_Minute / 60, ds.ds_Minute % 60);
 }
