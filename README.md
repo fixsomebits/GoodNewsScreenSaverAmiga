@@ -1,8 +1,7 @@
 # GoodNewsScreenSaverAmiga
 
 A screen saver for the **Amiga** (AmigaOS 3.2) that shows **current positive news**: headline, short teaser, source and
-a QR code that leads to the full article. It is the little sister of the Windows screen saver
-[GoodNewsScreenSaver](https://github.com/fixsomebits/CCGoodNewsScreenSaver).
+a QR code that leads to the full article.
 
 ![Theme "Sunrise" on a graphics card](docs/screenshots/rtg_sunrise.png)
 
