@@ -1,0 +1,33 @@
+; GoodNews - installation / Installation (double click the icon / Icon doppelklicken)
+.bra {
+.ket }
+failat 21
+echo "*NGoodNews - Installation*N"
+copy >NIL: GoodNews SYS:WBStartup/GoodNews clone
+if warn
+  echo "Kopieren fehlgeschlagen / could not copy the program."
+  quit 20
+endif
+if not exists SYS:WBStartup/GoodNews.info
+  copy >NIL: GoodNews.info SYS:WBStartup/GoodNews.info clone
+else
+  echo "Vorhandene Einstellungen (Icon) bleiben erhalten / keeping your settings."
+endif
+if not exists ENVARC:GoodNews
+  makedir ENVARC:GoodNews
+endif
+if not exists ENVARC:GoodNews/feeds.txt
+  copy >NIL: feeds.txt ENVARC:GoodNews/feeds.txt
+endif
+echo "Programm / program:  SYS:WBStartup/GoodNews"
+echo "Feeds:               ENVARC:GoodNews/feeds.txt"
+if not exists LIBS:amisslmaster.library
+  echo "*NHinweis: AmiSSL 6 fehlt. Fast alle Nachrichtenquellen brauchen es (https)."
+  echo "Note: AmiSSL 6 is missing. Almost all news sources need it (https)."
+  echo "Aminet: util/libs/AmiSSL-v6-OS3.lha"
+endif
+echo "*NFertig / done.*N"
+ask "Jetzt starten / start now? (y/n)"
+if warn
+  run <NIL: >NIL: WBLoad SYS:WBStartup/GoodNews
+endif

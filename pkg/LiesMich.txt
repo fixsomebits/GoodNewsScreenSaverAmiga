@@ -1,0 +1,69 @@
+GoodNews 0.4.0 - Bildschirmschoner mit positiven Nachrichten für den Amiga
+==========================================================================
+(c) 2026 Markus Debus          www.fixsomebits.net / info@fixsomebits.net
+https://github.com/fixsomebits/GoodNewsScreenSaverAmiga
+Testversion
+
+Zeigt nach einigen Minuten ohne Eingabe aktuelle positive Nachrichten aus
+RSS-Feeds: Überschrift, Kurztext und einen QR-Code zum Artikel. Das Programm
+ist die kleine Schwester des Windows-Bildschirmschoners GoodNewsScreenSaver.
+
+VORAUSSETZUNGEN
+  - AmigaOS 3.2, Prozessor ab 68020, ca. 8 MB Fast-RAM (Full HD: 20 MB)
+  - AGA, ECS oder Grafikkarte (Picasso96/CyberGraphX), z. B. PiStorm
+  - TCP/IP-Stack (z. B. Roadshow) mit bsdsocket.library
+  - AmiSSL 6 für https-Adressen (Aminet: util/libs/AmiSSL-v6-OS3.lha)
+  - richtig gestellte Uhr. Ohne sie funktioniert das Programm auch, aber das
+    Alter der Nachrichten und die Laufzeit der Zertifikate bleiben ungeprüft.
+
+INSTALLATION
+  Icon "Install" doppelklicken. Kopiert werden
+    SYS:WBStartup/GoodNews          das Programm mit seinen Einstellungen
+    ENVARC:GoodNews/feeds.txt       die Liste der Nachrichtenquellen
+  Zum Entfernen beide löschen, dazu die Datei ENVARC:GoodNews/cache.
+
+BEDIENUNG
+  Start von Hand    Ctrl + Alt + G, oder das Icon noch einmal doppelklicken,
+                    oder "Show Interface" in Exchange
+  Beenden des Bildes    Taste, Maustaste oder Maus bewegen
+  Beenden des Programms    in Exchange ("Remove")
+  Andere Bildschirmschoner (z. B. "Blanker") bitte abschalten.
+
+EINSTELLUNGEN
+  Icon SYS:WBStartup/GoodNews einmal anklicken, Menü Icons/Information.
+  Klammern um einen Eintrag schalten ihn ab. Danach das Programm neu starten.
+
+  TIMEOUT=5            Minuten ohne Eingabe bis zum Start, 0 = nie
+  SECONDS=20           Anzeigedauer pro Nachricht
+  THEME=random         sunrise, ocean, forest, lavender, night, paper
+  SIZE=5               Textgröße 1 bis 10
+  LANGUAGE=auto        de, en, fr, es, it, nl, pt; auto = wie das System
+  NEWSLANG=de,en       Sprachen der Nachrichten, sonst wie LANGUAGE
+  MAXAGE=7             höchstes Alter der Nachrichten in Tagen, 0 = egal
+  REFRESH=120          Minuten bis zum nächsten Laden der Feeds
+  BLACKAFTER=0         nach so vielen Minuten schwarzes Bild, 0 = nie
+  QRCODE, TEASER, STATUSBAR, CIRCLES, FADE = YES oder NO
+  CX_POPKEY=ctrl alt g Taste zum sofortigen Start
+  SCREENMODE=0x...     Bildschirmmodus, sonst der der Workbench
+  FONT=CGTriumvirate   Vektorschrift aus FONTS:
+  FEEDS=Datei          andere Liste der Nachrichtenquellen
+  PROXY=host:port      http-Proxy
+  VERIFY=YES           Zertifikate prüfen
+  LOG=RAM:GoodNews.log Protokoll zur Fehlersuche
+
+  In der Shell geht das genauso: GoodNews NOW=YES THEME=night LANGUAGE=de
+
+NACHRICHTENQUELLEN
+  ENVARC:GoodNews/feeds.txt mit einem Texteditor bearbeiten. Allgemeine
+  Nachrichten und Technik-Portale stehen schon darin, sind aber aus.
+
+HINWEIS
+  Die Nachrichten werden direkt bei den Anbietern geladen; angezeigt werden nur
+  Überschrift, Kurztext und Link. Alle Rechte bleiben bei den Anbietern. Die
+  Anzeige auf öffentlich sichtbaren Bildschirmen (z. B. Wartezimmer) ist eine
+  rechtliche Grauzone.
+
+LIZENZ
+  GNU GPL Version 3 oder neuer mit Pflicht zur Namensnennung, siehe LICENSE und
+  NOTICE. Der kommentierte Quelltext liegt in der Schublade "src".
+  QR-Codes: QR Code generator library, (c) Project Nayuki (MIT-Lizenz)

@@ -1,0 +1,131 @@
+; GoodNews - news sources / Nachrichtenquellen
+;
+; One feed per line:  Name | Address | Language
+; Ein Feed pro Zeile: Name | Adresse | Sprache
+;
+; Lines starting with ; or # are switched off. Only feeds in the language of the
+; program (or in the languages of the tooltype NEWSLANG) are used. Feeds without
+; a language are always used.
+; Zeilen mit ; oder # am Anfang sind ausgeschaltet. Verwendet werden nur Feeds in
+; der Sprache des Programms (oder in den Sprachen aus dem Tooltype NEWSLANG).
+; Feeds ohne Sprachangabe werden immer verwendet.
+;
+
+; ---- Deutsch: positive news ----
+Squirrel News (Deutsch) | https://squirrel-news.net/de/feed/ | de
+Good News (goodnews.eu) | https://goodnews.eu/feed/ | de
+Perspective Daily | https://perspective-daily.de/article/feed/rss/public/ | de
+RESET | https://reset.org/feed/ | de
+
+; ---- Deutsch: general news ----
+; tagesschau | https://www.tagesschau.de/index~rss2.xml | de
+; ZDFheute | https://www.zdfheute.de/rss/zdf/nachrichten | de
+; Deutschlandfunk | https://www.deutschlandfunk.de/nachrichten-100.rss | de
+; DW Deutsch | https://rss.dw.com/rdf/rss-de-all | de
+; SRF News | https://www.srf.ch/news/bnf/rss/1646 | de
+
+; ---- Deutsch: technology ----
+; heise online | https://www.heise.de/rss/heise-atom.xml | de
+; Golem.de | https://rss.golem.de/rss.php?feed=RSS2.0 | de
+; ComputerBase | https://www.computerbase.de/rss/news.xml | de
+; t3n | https://t3n.de/rss.xml | de
+; Borns IT- und Windows-Blog | https://borncity.com/blog/feed/ | de
+
+; ---- English: positive news ----
+Squirrel News (English) | https://squirrel-news.net/feed/ | en
+Good News Network | https://www.goodnewsnetwork.org/feed/ | en
+Positive News | https://www.positive.news/feed/ | en
+Reasons to be Cheerful | https://reasonstobecheerful.world/feed/ | en
+Good Good Good | https://www.goodgoodgood.co/articles/rss.xml | en
+The Optimist Daily | https://www.optimistdaily.com/feed/ | en
+Fix The News | https://fixthenews.com/feed | en
+DailyGood | https://www.dailygood.org/feed | en
+The Better India | https://thebetterindia.com/feed/ | en
+Upworthy | https://www.upworthy.com/feeds/feed.rss | en
+
+; ---- English: general news ----
+; BBC News | https://feeds.bbci.co.uk/news/rss.xml | en
+; DW English | https://rss.dw.com/rdf/rss-en-all | en
+; NPR News | https://feeds.npr.org/1001/rss.xml | en
+; RTÉ News | https://www.rte.ie/feeds/rss/?index=/news/ | en
+; Al Jazeera English | https://www.aljazeera.com/xml/rss/all.xml | en
+
+; ---- English: technology ----
+; Ars Technica | https://feeds.arstechnica.com/arstechnica/index | en
+; The Register | https://www.theregister.com/headlines.atom | en
+; BleepingComputer | https://www.bleepingcomputer.com/feed/ | en
+; The Verge | https://www.theverge.com/rss/index.xml | en
+; TechCrunch | https://techcrunch.com/feed/ | en
+
+; ---- Français: positive news ----
+Positivr | https://positivr.fr/feed/ | fr
+Kaizen | https://www.kaizen-magazine.com/feed/ | fr
+
+; ---- Français: general news ----
+; franceinfo | https://www.francetvinfo.fr/titres.rss | fr
+; RFI | https://www.rfi.fr/fr/rss | fr
+; France 24 | https://www.france24.com/fr/rss | fr
+; RTBF Info | https://rss.rtbf.be/article/rss/highlight_rtbf_info.xml | fr
+
+; ---- Français: technology ----
+; Numerama | https://www.numerama.com/feed/ | fr
+; 01net | https://www.01net.com/feed/ | fr
+; Le Monde Informatique | https://www.lemondeinformatique.fr/rss.xml | fr
+; Clubic | https://www.clubic.com/feed/rss | fr
+
+; ---- Español: positive news ----
+Cuéntame algo bueno | https://www.cuentamealgobueno.com/feed/ | es
+
+; ---- Español: general news ----
+; RTVE Noticias | https://api2.rtve.es/rss/temas_noticias.xml | es
+; DW Español | https://rss.dw.com/rdf/rss-sp-all | es
+; France 24 Español | https://www.france24.com/es/rss | es
+; Europa Press | https://www.europapress.es/rss/rss.aspx | es
+
+; ---- Español: technology ----
+; Xataka | https://www.xataka.com/feedburner.xml | es
+; Genbeta | https://www.genbeta.com/feedburner.xml | es
+; MuyComputer | https://www.muycomputer.com/feed/ | es
+
+; ---- Italiano: positive news ----
+Buone Notizie | https://www.buonenotizie.it/feed/ | it
+Italia che Cambia | https://www.italiachecambia.org/feed/ | it
+
+; ---- Italiano: general news ----
+; ANSA | https://www.ansa.it/sito/ansait_rss.xml | it
+; RaiNews | https://www.rainews.it/rss/tutti | it
+; Sky TG24 | https://tg24.sky.it/rss/tg24.xml | it
+
+; ---- Italiano: technology ----
+; HDblog | https://www.hdblog.it/feed/ | it
+; Tom's Hardware Italia | https://www.tomshw.it/feed | it
+; DDay.it | https://www.dday.it/rss | it
+
+; ---- Nederlands: positive news ----
+Goed Nieuws | https://www.goednieuwssite.org/feed/ | nl
+NU.nl Goed nieuws | https://www.nu.nl/rss/goed-nieuws | nl
+
+; ---- Nederlands: general news ----
+; NOS | https://feeds.nos.nl/nosnieuwsalgemeen | nl
+; VRT NWS | https://www.vrt.be/vrtnws/nl.rss.articles.xml | nl
+; NU.nl | https://www.nu.nl/rss/Algemeen | nl
+
+; ---- Nederlands: technology ----
+; Techzine | https://www.techzine.nl/feed/ | nl
+; Security.NL | https://www.security.nl/rss/headlines.xml | nl
+; Computable | https://www.computable.nl/feed/ | nl
+; Bright | https://www.bright.nl/feed/news.xml | nl
+
+; ---- Português: positive news ----
+Só Notícia Boa | https://www.sonoticiaboa.com.br/feed/ | pt
+
+; ---- Português: general news ----
+; RTP Notícias | https://www.rtp.pt/noticias/rss | pt
+; Agência Brasil | https://agenciabrasil.ebc.com.br/rss/ultimasnoticias/feed.xml | pt
+; DW Brasil | https://rss.dw.com/rdf/rss-br-all | pt
+; g1 | https://g1.globo.com/rss/g1/ | pt
+
+; ---- Português: technology ----
+; Olhar Digital | https://olhardigital.com.br/feed/ | pt
+; Pplware | https://pplware.sapo.pt/feed/ | pt
+; Canaltech | https://canaltech.com.br/rss/ | pt
